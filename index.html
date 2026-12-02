@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Notes Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Student Notes Hub</h1>
+        <p>Share Knowledge, Learn Together</p>
+    </header>
+
+    <main>
+        <section class="upload">
+            <h2>Upload Your Notes</h2>
+
+            <input type="text" id="studentName"
+                   placeholder="Enter Student Name">
+
+            <input type="text" id="subject"
+                   placeholder="Enter Subject">
+
+            <select id="semester">
+                <option value="">Select Semester</option>
+                <option>1st Semester</option>
+                <option>2nd Semester</option>
+                <option>3rd Semester</option>
+                <option>4th Semester</option>
+                <option>5th Semester</option>
+                <option>6th Semester</option>
+                <option>7th Semester</option>
+                <option>8th Semester</option>
+            </select>
+
+            <input type="file" id="notesFile"
+                   accept=".pdf,application/pdf">
+
+            <button id="uploadBtn">Upload Notes</button>
+            <p id="status"></p>
+        </section>
+
+        <section class="notes">
+            <h2>Available Student Notes</h2>
+
+            <input type="text" id="search"
+                   placeholder="Search by subject...">
+
+            <div id="notesList">
+                Loading notes...
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Student Notes Hub</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
